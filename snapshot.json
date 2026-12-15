@@ -30,7 +30,7 @@
       "2026-12-15 10:08:33",
       "2026-12-15 10:10:43",
       "https://service.taipower.com.tw/ksds1/",
-      "成功",
+      "資料過期",
       "2"
     ],
     [
@@ -41,7 +41,7 @@
       "2026-12-15 10:08:32",
       "2026-12-15 10:10:43",
       "https://service.taipower.com.tw/ksds1/",
-      "成功",
+      "資料過期",
       "2"
     ],
     [
@@ -401820,9 +401820,9 @@
       "fetched_at": "2026-12-15 10:10:43",
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
-        "status": "fresh",
-        "official_age_seconds": 255,
-        "fetch_age_seconds": 11,
+        "status": "stale",
+        "official_age_seconds": 441,
+        "fetch_age_seconds": 197,
         "official_ahead_of_fetch_seconds": -244,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -401838,8 +401838,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 40,
-        "fetch_age_seconds": 11,
+        "official_age_seconds": 226,
+        "fetch_age_seconds": 197,
         "official_ahead_of_fetch_seconds": -29,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -401857,8 +401857,8 @@
       "source_url": "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
       "quality": {
         "status": "clock_skew",
-        "official_age_seconds": 11,
-        "fetch_age_seconds": 12,
+        "official_age_seconds": 197,
+        "fetch_age_seconds": 198,
         "official_ahead_of_fetch_seconds": 1,
         "max_age_seconds": 300,
         "official_future_at_fetch": true
@@ -401874,8 +401874,8 @@
       "source_url": "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
       "quality": {
         "status": "clock_skew",
-        "official_age_seconds": -19,
-        "fetch_age_seconds": 12,
+        "official_age_seconds": 167,
+        "fetch_age_seconds": 198,
         "official_ahead_of_fetch_seconds": 31,
         "max_age_seconds": 300,
         "official_future_at_fetch": true
@@ -401890,9 +401890,9 @@
       "fetched_at": "2026-12-15 10:10:43",
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
-        "status": "fresh",
-        "official_age_seconds": 141,
-        "fetch_age_seconds": 11,
+        "status": "stale",
+        "official_age_seconds": 327,
+        "fetch_age_seconds": 197,
         "official_ahead_of_fetch_seconds": -130,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -401907,9 +401907,9 @@
       "fetched_at": "2026-12-15 10:10:43",
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
-        "status": "fresh",
-        "official_age_seconds": 142,
-        "fetch_age_seconds": 11,
+        "status": "stale",
+        "official_age_seconds": 328,
+        "fetch_age_seconds": 197,
         "official_ahead_of_fetch_seconds": -131,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -401924,9 +401924,9 @@
       "fetched_at": "2026-12-15 10:10:43",
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
-        "status": "fresh",
-        "official_age_seconds": 255,
-        "fetch_age_seconds": 11,
+        "status": "stale",
+        "official_age_seconds": 441,
+        "fetch_age_seconds": 197,
         "official_ahead_of_fetch_seconds": -244,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -401942,8 +401942,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 40,
-        "fetch_age_seconds": 11,
+        "official_age_seconds": 226,
+        "fetch_age_seconds": 197,
         "official_ahead_of_fetch_seconds": -29,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -401959,8 +401959,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -401976,8 +401976,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -401993,8 +401993,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402010,8 +402010,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402027,8 +402027,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402044,8 +402044,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402061,8 +402061,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402078,8 +402078,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 234,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 420,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -233,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402095,8 +402095,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402112,8 +402112,8 @@
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 1,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 187,
         "official_ahead_of_fetch_seconds": -353,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402129,8 +402129,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402146,8 +402146,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402163,8 +402163,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402180,8 +402180,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402197,8 +402197,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402214,8 +402214,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402231,8 +402231,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402248,8 +402248,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402265,8 +402265,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402282,8 +402282,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402299,8 +402299,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402316,8 +402316,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402333,8 +402333,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402350,8 +402350,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402367,8 +402367,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402384,8 +402384,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402401,8 +402401,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402418,8 +402418,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402435,8 +402435,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402452,8 +402452,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402469,8 +402469,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402486,8 +402486,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402503,8 +402503,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402520,8 +402520,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402537,8 +402537,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402554,8 +402554,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402571,8 +402571,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402588,8 +402588,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402605,8 +402605,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402622,8 +402622,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402639,8 +402639,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402656,8 +402656,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402673,8 +402673,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402690,8 +402690,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402707,8 +402707,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402724,8 +402724,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402741,8 +402741,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402758,8 +402758,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402775,8 +402775,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402792,8 +402792,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402809,8 +402809,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402826,8 +402826,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402843,8 +402843,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402860,8 +402860,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402877,8 +402877,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402894,8 +402894,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402911,8 +402911,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402928,8 +402928,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402945,8 +402945,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402962,8 +402962,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402979,8 +402979,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -402996,8 +402996,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403013,8 +403013,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403030,8 +403030,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403047,8 +403047,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403064,8 +403064,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403081,8 +403081,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403098,8 +403098,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403115,8 +403115,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403132,8 +403132,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403149,8 +403149,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403166,8 +403166,8 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 354,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 540,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -354,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
@@ -403183,15 +403183,15 @@
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 654,
-        "fetch_age_seconds": 0,
+        "official_age_seconds": 840,
+        "fetch_age_seconds": 186,
         "official_ahead_of_fetch_seconds": -654,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
     }
   ],
-  "generated_at": "2026-12-15 10:10:54 +08:00",
+  "generated_at": "2026-12-15 10:14:00 +08:00",
   "caskMonitoring": {
     "npp1": {
       "schema_version": 1,
