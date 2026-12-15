@@ -49,6 +49,29 @@ const plantNames=['核一廠乾貯','核二廠乾貯'];
 const caps=[25,27],per=[56,87];
 let current=null,backup=null,period=1,seq=0,refreshing=false,lastError=false;
 const endpoint=String(window.RADWATCH_API||'').trim();
+
+// Public snapshots: bypass stale mutable Raw URLs using immutable commit URLs.
+// No token; bounded API checks, monotonic snapshot selection.
+const snapshotRaw='https://raw.githubusercontent.com/about0122/radwatch-taiwan/main/snapshot.json';
+const snapshotCommits='https://api.github.com/repos/about0122/radwatch-taiwan/commits?sha=main&path=snapshot.json&per_page=1';
+let versionCheckAfter=0,knownSnapshotCommit='',verifiedSnapshot=null;
+function snapshotStamp(raw){const s=String(raw?.generated_at||'').trim().replace(' ','T').replace(/\s+([+-]\d{2}:?\d{2})$/,'$1').replace(/([+-]\d{2})(\d{2})$/,'$1:$2');if(!s)return 0;const t=Date.parse(/(?:Z|[+-]\d{2}:\d{2})$/i.test(s)?s:s+'+08:00');return Number.isFinite(t)?t:0}
+async function snapshotRequest(url,timeout=15000){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeout);try{const response=await fetch(url,{signal:controller.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok){const e=Error('HTTP '+response.status);e.status=response.status;throw e}return await response.json()}finally{clearTimeout(timer)}}
+function validSnapshot(raw){return Array.isArray(raw?.latest)&&raw.latest.length>0&&snapshotStamp(raw)>0}
+async function readPublicSnapshot(){
+  let best=null,source='',rawError=null;
+  try{const raw=await snapshotRequest(snapshotRaw+'?t='+Date.now());if(!validSnapshot(raw))throw Error('快照格式或時間無效');best=raw;source='GitHub Raw'}catch(e){rawError=e}
+  if(Date.now()>=versionCheckAfter&&(!best||Date.now()-snapshotStamp(best)>120000)){
+    versionCheckAfter=Date.now()+120000;
+    try{const list=await snapshotRequest(snapshotCommits+'&_='+Date.now(),10000),sha=list?.[0]?.sha;if(typeof sha!=='string'||!/^[a-f0-9]{40}$/i.test(sha))throw Error('無法取得快照版本');
+      if(sha!==knownSnapshotCommit||!verifiedSnapshot){const raw=await snapshotRequest('https://raw.githubusercontent.com/about0122/radwatch-taiwan/'+sha+'/snapshot.json');if(!validSnapshot(raw))throw Error('版本快照無效');verifiedSnapshot=raw;knownSnapshotCommit=sha}
+    }catch(e){if(e.status===403||e.status===429)versionCheckAfter=Date.now()+600000;console.warn('GitHub 版本查詢暫不可用',e)}
+  }
+  if(verifiedSnapshot&&(!best||snapshotStamp(verifiedSnapshot)>=snapshotStamp(best))){best=verifiedSnapshot;source='GitHub 版本直讀'}
+  if(!best)throw rawError||Error('無法讀取監測快照');
+  return {raw:best,source};
+}
+
 const caskPanels=[...document.querySelectorAll('.capacity-grid')].map(x=>x.closest('.panel'));
 const barPanel=q('#bars').parentElement, compareNote=barPanel.querySelector('p[style]');
 const nationalPanel=q('#national-summary').closest('.panel');
@@ -74,6 +97,6 @@ function jsonp(params){return new Promise((resolve,reject)=>{const cb='radwatch_
 async function drawHistory(){const ticket=++seq;let keys;try{keys=JSON.parse(q('#station').value);}catch{return;}const [source,station]=keys;const el=q('#chartnote');el.textContent='讀取歷史紀錄…';let rows=backup?.history||[];if(current?.mode==='live'&&endpoint){try{rows=(await jsonp({source,station,days:period})).history||[];}catch{if(ticket===seq)el.textContent='歷史 API 讀取失敗；以下若有資料為快照。';}}if(ticket!==seq)return;const t=latestDate(current.latest)||Date.now();const points=rows.filter(r=>r[0]===source&&r[1]===station&&val(r[2])&&r[7]==='成功').map(r=>[date(r[4]),num(r[2])]).filter(p=>Number.isFinite(p[0])&&p[0]>=t-period*86400000&&p[0]<=t+120000).sort((a,b)=>a[0]-b[0]);if(!points.length){el.textContent='這段期間無可用歷史資料';return;}const minT=t-period*86400000,maxT=t+120000,minV=0,maxV=Math.max(.01,...points.map(p=>p[1]))*1.15;const x=v=>92+(v-minT)/(maxT-minT)*376,y=v=>150-v/maxV*120;const coords=points.map(p=>x(p[0]).toFixed(2)+','+y(p[1]).toFixed(2)).join(' ');el.innerHTML='<div style="width:100%"><div class="small">'+esc(source+'｜'+station)+' · μSv/h</div><svg role="img" aria-label="歷史輻射趨勢折線圖" viewBox="0 0 480 185" width="100%"><path d="M92 20V150H468" stroke="#516579" fill="none"/>'+[0,.5,1].map(k=>'<line x1="92" x2="468" y1="'+y(k*maxV)+'" y2="'+y(k*maxV)+'" stroke="#27394b"/><text x="2" y="'+(y(k*maxV)+4)+'" font-size="10" fill="#9eb2c7">'+(k*maxV).toFixed(3)+' μSv/h</text>').join('')+'<polyline points="'+coords+'" stroke="#55dfc4" stroke-width="2" fill="none"/>'+points.map(p=>'<circle cx="'+x(p[0])+'" cy="'+y(p[1])+'" r="2" fill="#55dfc4"><title>'+esc(tw(p[0])+' · '+p[1].toFixed(3)+' μSv/h')+'</title></circle>').join('')+'<text x="92" y="170" font-size="10" fill="#9eb2c7">'+esc(tw(minT).slice(5,16))+'</text><text x="468" y="170" text-anchor="end" font-size="10" fill="#9eb2c7">'+esc(tw(t).slice(5,16))+'</text></svg><p class="small">'+points.length+' 筆 · '+(current.mode==='live'?'依取得資料':'歷史快照')+'，僅顯示有效紀錄</p></div>';}
 q('#station').onchange=drawHistory;
 document.querySelectorAll('#period button').forEach((b,i)=>b.onclick=()=>{document.querySelectorAll('#period button').forEach(x=>x.classList.remove('active'));b.classList.add('active');period=[1,7,30][i];drawHistory();});
-async function refresh(){if(refreshing)return;refreshing=true;try{const r=await fetch('./snapshot.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('snapshot');backup=await r.json();if(!Array.isArray(backup.latest))throw Error('snapshot');let data=backup;lastError=false;if(endpoint){try{data=await jsonp({});if(!Array.isArray(data.latest)||!data.latest.length)throw Error('empty');}catch{lastError=true;data=current?.mode==='live'?current:backup;}}render(data);}catch{lastError=true;if(current)status();else{q('.pill').textContent='資料讀取失敗';q('#data-status').textContent='尚未取得監測資料；請稍後重新整理。';}}finally{refreshing=false;}}
+async function refresh(){if(refreshing)return;refreshing=true;try{let result;try{result=await readPublicSnapshot()}catch(e){const u='./snapshot.json?t='+Date.now();const raw=await snapshotRequest(u);if(!validSnapshot(raw))throw e;result={raw,source:'GitHub Pages'}}if(!backup||snapshotStamp(result.raw)>=snapshotStamp(backup))backup=result.raw;let data=backup;lastError=false;if(endpoint){try{const live=await jsonp({});if(!Array.isArray(live.latest)||!live.latest.length)throw Error('empty');if(latestDate(live.latest)>=latestDate(data.latest))data=live}catch{lastError=true;if(current?.mode==='live'&&latestDate(current.latest)>latestDate(data.latest))data=current}}if(current&&latestDate(current.latest)>latestDate(data.latest))data=current;render(data);}catch{lastError=true;if(current)status();else{q('.pill').textContent='資料讀取失敗';q('#data-status').textContent='尚未取得監測資料；請稍後重新整理。';}}finally{refreshing=false;}}
 refresh();setInterval(refresh,60000);
 </script></body></html>
