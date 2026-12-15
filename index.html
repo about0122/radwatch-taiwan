@@ -53,21 +53,29 @@ const endpoint=String(window.RADWATCH_API||'').trim();
 // Public snapshots: bypass stale mutable Raw URLs using immutable commit URLs.
 // No token; bounded API checks, monotonic snapshot selection.
 const snapshotRaw='https://raw.githubusercontent.com/about0122/radwatch-taiwan/main/snapshot.json';
-const snapshotCommits='https://api.github.com/repos/about0122/radwatch-taiwan/commits?sha=main&path=snapshot.json&per_page=1';
+const snapshotCommits='https://api.github.com/repos/about0122/radwatch-taiwan/git/ref/heads/main';
 let versionCheckAfter=0,knownSnapshotCommit='',verifiedSnapshot=null;
 function snapshotStamp(raw){const s=String(raw?.generated_at||'').trim().replace(' ','T').replace(/\s+([+-]\d{2}:?\d{2})$/,'$1').replace(/([+-]\d{2})(\d{2})$/,'$1:$2');if(!s)return 0;const t=Date.parse(/(?:Z|[+-]\d{2}:\d{2})$/i.test(s)?s:s+'+08:00');return Number.isFinite(t)?t:0}
 async function snapshotRequest(url,timeout=15000){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeout);try{const response=await fetch(url,{signal:controller.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!response.ok){const e=Error('HTTP '+response.status);e.status=response.status;throw e}return await response.json()}finally{clearTimeout(timer)}}
 function validSnapshot(raw){return Array.isArray(raw?.latest)&&raw.latest.length>0&&snapshotStamp(raw)>0}
 async function readPublicSnapshot(){
-  let best=null,source='',rawError=null;
-  try{const raw=await snapshotRequest(snapshotRaw+'?t='+Date.now());if(!validSnapshot(raw))throw Error('快照格式或時間無效');best=raw;source='GitHub Raw'}catch(e){rawError=e}
-  if(Date.now()>=versionCheckAfter&&(!best||Date.now()-snapshotStamp(best)>120000)){
+  let best=verifiedSnapshot,source=best?'GitHub 版本直讀':'',rawError=null;
+  if(Date.now()>=versionCheckAfter){
     versionCheckAfter=Date.now()+120000;
-    try{const list=await snapshotRequest(snapshotCommits+'&_='+Date.now(),10000),sha=list?.[0]?.sha;if(typeof sha!=='string'||!/^[a-f0-9]{40}$/i.test(sha))throw Error('無法取得快照版本');
-      if(sha!==knownSnapshotCommit||!verifiedSnapshot){const raw=await snapshotRequest('https://raw.githubusercontent.com/about0122/radwatch-taiwan/'+sha+'/snapshot.json');if(!validSnapshot(raw))throw Error('版本快照無效');verifiedSnapshot=raw;knownSnapshotCommit=sha}
+    try{
+      const ref=await snapshotRequest(snapshotCommits,10000),sha=ref?.object?.sha;
+      if(typeof sha!=='string'||!/^[a-f0-9]{40}$/i.test(sha))throw Error('無法取得快照版本');
+      if(sha!==knownSnapshotCommit||!verifiedSnapshot){
+        const raw=await snapshotRequest('https://raw.githubusercontent.com/about0122/radwatch-taiwan/'+sha+'/snapshot.json');
+        if(!validSnapshot(raw))throw Error('版本快照無效');
+        if(!verifiedSnapshot||snapshotStamp(raw)>=snapshotStamp(verifiedSnapshot)){verifiedSnapshot=raw;knownSnapshotCommit=sha}
+      }
+      if(verifiedSnapshot){best=verifiedSnapshot;source='GitHub 版本直讀'}
     }catch(e){if(e.status===403||e.status===429)versionCheckAfter=Date.now()+600000;console.warn('GitHub 版本查詢暫不可用',e)}
   }
-  if(verifiedSnapshot&&(!best||snapshotStamp(verifiedSnapshot)>=snapshotStamp(best))){best=verifiedSnapshot;source='GitHub 版本直讀'}
+  if(!best||Date.now()-snapshotStamp(best)>120000){
+    try{const raw=await snapshotRequest(snapshotRaw+'?t='+Date.now());if(!validSnapshot(raw))throw Error('快照格式或時間無效');if(!best||snapshotStamp(raw)>snapshotStamp(best)){best=raw;source='GitHub Raw'}}catch(e){rawError=e}
+  }
   if(!best)throw rawError||Error('無法讀取監測快照');
   return {raw:best,source};
 }
