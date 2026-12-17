@@ -6,7 +6,7 @@
       "0.050",
       "μSv/h",
       "2026-12-16 09:07:53",
-      "2026-12-17 08:55:04",
+      "2026-12-17 09:00:03",
       "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
       "資料過期",
       "17"
@@ -14,10 +14,10 @@
     [
       "核一廠乾貯",
       "乾貯南站",
-      "0.062",
+      "0.063",
       "μSv/h",
-      "2026-12-17 08:55:33",
-      "2026-12-17 08:55:04",
+      "2026-12-17 09:00:33",
+      "2026-12-17 09:00:03",
       "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
       "成功",
       "17"
@@ -47,30 +47,30 @@
     [
       "臺北市監測網",
       "中正",
-      "0.063",
+      "0.055",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "信義",
-      "0.069",
+      "0.081",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "中北",
-      "0.060",
+      "0.066",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
@@ -79,18 +79,18 @@
       "承德",
       "0.057",
       "μSv/h",
-      "2026-12-17 08:52",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:57",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "內湖",
-      "0.081",
+      "0.078",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
@@ -99,48 +99,48 @@
       "木柵",
       "0.064",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "南港",
-      "0.072",
+      "0.067",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "大直",
-      "0.061",
+      "0.063",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "陽明山",
-      "0.039",
+      "0.038",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
     [
       "臺北市監測網",
       "台北",
-      "0.059",
+      "0.060",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
     ],
@@ -149,8 +149,8 @@
       "東引",
       "0.034",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -160,17 +160,17 @@
       "0.042",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "榮湖淨水廠",
-      "0.033",
+      "0.034",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -180,47 +180,47 @@
       "0.068",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "澎湖",
-      "0.031",
+      "0.030",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "七美",
-      "0.040",
+      "0.039",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "石門",
-      "0.041",
+      "0.042",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "清華大學",
-      "0.031",
+      "0.030",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -229,68 +229,68 @@
       "茂林",
       "0.037",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "陽明山",
-      "0.039",
+      "0.038",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "台北",
-      "0.059",
+      "0.060",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "龍潭",
-      "0.059",
+      "0.057",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "新竹",
-      "0.053",
+      "0.054",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "鯉魚潭水庫",
-      "0.053",
+      "0.052",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "彰化",
-      "0.087",
+      "0.089",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -299,18 +299,18 @@
       "台中",
       "0.053",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "麥寮",
-      "0.053",
+      "0.056",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -320,7 +320,7 @@
       "0.053",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -329,8 +329,8 @@
       "新營",
       "0.056",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -340,7 +340,7 @@
       "0.045",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -349,18 +349,18 @@
       "南化水庫",
       "0.048",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "台南",
-      "0.053",
+      "0.055",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -369,8 +369,8 @@
       "阿里山",
       "0.099",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -379,8 +379,8 @@
       "南投",
       "0.050",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -390,7 +390,7 @@
       "0.047",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -400,27 +400,27 @@
       "0.054",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "小琉球",
-      "0.058",
+      "0.056",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "龍泉",
-      "0.045",
+      "0.044",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -429,8 +429,8 @@
       "金山",
       "0.044",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -439,28 +439,28 @@
       "石崩山",
       "0.035",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "石門水庫",
-      "0.032",
+      "0.031",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "新店",
-      "0.048",
+      "0.047",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -470,7 +470,7 @@
       "0.046",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -479,18 +479,18 @@
       "苗栗",
       "0.038",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "磺潭",
-      "0.050",
+      "0.051",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -499,38 +499,38 @@
       "三芝",
       "0.045",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "恆春",
-      "0.042",
+      "0.043",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "大武",
-      "0.045",
+      "0.044",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "牡丹水庫",
-      "0.049",
+      "0.050",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -539,8 +539,8 @@
       "滿州",
       "0.047",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -549,8 +549,8 @@
       "墾丁",
       "0.042",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -559,28 +559,28 @@
       "後壁湖",
       "0.031",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "彭佳嶼",
-      "0.053",
+      "0.052",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "基隆",
-      "0.050",
+      "0.046",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -590,17 +590,17 @@
       "0.043",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "澳底",
-      "0.053",
+      "0.051",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -610,7 +610,7 @@
       "0.040",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -620,7 +620,7 @@
       "0.067",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -630,7 +630,7 @@
       "0.055",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -639,8 +639,8 @@
       "野柳",
       "0.040",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -650,7 +650,7 @@
       "0.055",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -660,7 +660,7 @@
       "0.046",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -669,8 +669,8 @@
       "大坪",
       "0.052",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -680,17 +680,17 @@
       "0.032",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "玉里",
-      "0.037",
+      "0.036",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -699,8 +699,8 @@
       "合歡山",
       "0.125",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -709,8 +709,8 @@
       "台東",
       "0.044",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -719,8 +719,8 @@
       "屏東市",
       "0.049",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -730,17 +730,17 @@
       "0.032",
       "μSv/h",
       "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "蘭嶼氣象站",
-      "0.017",
+      "0.016",
       "μSv/h",
-      "2026-12-17 08:45",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -749,18 +749,18 @@
       "貯存場大門口",
       "0.020",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
     [
       "核安會全國監測網",
       "椰油",
-      "0.038",
+      "0.039",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ],
@@ -769,8 +769,8 @@
       "大光",
       "0.052",
       "μSv/h",
-      "2026-12-17 08:50",
-      "2026-12-17 08:55:22",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
       "https://www.nusc.gov.tw/gammadetect.html",
       "成功"
     ]
@@ -813765,6 +813765,746 @@
       "2026-12-17 08:55:22",
       "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "成功"
+    ],
+    [
+      "核一廠乾貯",
+      "乾貯南站",
+      "0.063",
+      "μSv/h",
+      "2026-12-17 09:00:33",
+      "2026-12-17 09:00:03",
+      "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "七美",
+      "0.039",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "三芝",
+      "0.045",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "南化水庫",
+      "0.048",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "南投",
+      "0.050",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "台中",
+      "0.053",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "台北",
+      "0.060",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "台南",
+      "0.055",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "台東",
+      "0.044",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "合歡山",
+      "0.125",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "嘉義",
+      "0.045",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "基隆",
+      "0.046",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "墾丁",
+      "0.042",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "大光",
+      "0.052",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "大坪",
+      "0.052",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "大武",
+      "0.044",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "大鵬",
+      "0.046",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "宜蘭",
+      "0.055",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "小琉球",
+      "0.056",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "屏東市",
+      "0.049",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "彭佳嶼",
+      "0.052",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "彰化",
+      "0.089",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "後壁湖",
+      "0.031",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "恆春",
+      "0.043",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "新店",
+      "0.047",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "新營",
+      "0.056",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "新竹",
+      "0.054",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "東引",
+      "0.034",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "林園",
+      "0.054",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "椰油",
+      "0.039",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "榮湖淨水廠",
+      "0.034",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "清華大學",
+      "0.030",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "滿州",
+      "0.047",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "澎湖",
+      "0.030",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "澳底",
+      "0.051",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "牡丹水庫",
+      "0.050",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "玉里",
+      "0.036",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "石崩山",
+      "0.035",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "石門",
+      "0.042",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "石門水庫",
+      "0.031",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "磺潭",
+      "0.051",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "竹北",
+      "0.046",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "綠島",
+      "0.032",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "花蓮",
+      "0.032",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "苗栗",
+      "0.038",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "茂林",
+      "0.037",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "萬里",
+      "0.055",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "蘭嶼氣象站",
+      "0.016",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "貢寮",
+      "0.040",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "貯存場大門口",
+      "0.020",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "野柳",
+      "0.040",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "金山",
+      "0.044",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "金門氣象站",
+      "0.068",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "阿里山",
+      "0.099",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "陽明山",
+      "0.038",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "雙溪",
+      "0.067",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "雲林",
+      "0.053",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "頭城",
+      "0.043",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "馬祖",
+      "0.042",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "高雄",
+      "0.047",
+      "μSv/h",
+      "2026-12-17 08:50",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "鯉魚潭水庫",
+      "0.052",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "麥寮",
+      "0.056",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "龍泉",
+      "0.044",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "核安會全國監測網",
+      "龍潭",
+      "0.057",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:14",
+      "https://www.nusc.gov.tw/gammadetect.html",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "中北",
+      "0.066",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "中正",
+      "0.055",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "信義",
+      "0.081",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "內湖",
+      "0.078",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "南港",
+      "0.067",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "台北",
+      "0.060",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "大直",
+      "0.063",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "承德",
+      "0.057",
+      "μSv/h",
+      "2026-12-17 08:57",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "木柵",
+      "0.064",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
+    ],
+    [
+      "臺北市監測網",
+      "陽明山",
+      "0.038",
+      "μSv/h",
+      "2026-12-17 08:55",
+      "2026-12-17 09:01:13",
+      "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "成功"
     ]
   ],
   "mode": "snapshot",
@@ -836831,8 +837571,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 658,
-        "fetch_age_seconds": 16,
+        "official_age_seconds": 1010,
+        "fetch_age_seconds": 368,
         "official_ahead_of_fetch_seconds": -642,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -836848,8 +837588,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 458,
-        "fetch_age_seconds": 16,
+        "official_age_seconds": 810,
+        "fetch_age_seconds": 368,
         "official_ahead_of_fetch_seconds": -442,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -836863,13 +837603,13 @@
       "value": "0.050",
       "unit": "μSv/h",
       "official_time": "2026-12-16 09:07:53",
-      "fetched_at": "2026-12-17 08:55:04",
+      "fetched_at": "2026-12-17 09:00:03",
       "source_url": "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 85649,
-        "fetch_age_seconds": 18,
-        "official_ahead_of_fetch_seconds": -85631,
+        "official_age_seconds": 86001,
+        "fetch_age_seconds": 71,
+        "official_ahead_of_fetch_seconds": -85930,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
       }
@@ -836877,16 +837617,16 @@
     {
       "network": "核一廠乾貯",
       "station": "乾貯南站",
-      "value": "0.062",
+      "value": "0.063",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:55:33",
-      "fetched_at": "2026-12-17 08:55:04",
+      "official_time": "2026-12-17 09:00:33",
+      "fetched_at": "2026-12-17 09:00:03",
       "source_url": "https://service.taipower.com.tw/wapp4/DSTMS/DSRAD.aspx",
       "quality": {
         "status": "clock_skew",
-        "official_age_seconds": -11,
-        "fetch_age_seconds": 18,
-        "official_ahead_of_fetch_seconds": 29,
+        "official_age_seconds": 41,
+        "fetch_age_seconds": 71,
+        "official_ahead_of_fetch_seconds": 30,
         "max_age_seconds": 300,
         "official_future_at_fetch": true
       }
@@ -836901,8 +837641,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 498,
-        "fetch_age_seconds": 16,
+        "official_age_seconds": 850,
+        "fetch_age_seconds": 368,
         "official_ahead_of_fetch_seconds": -482,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -836918,8 +837658,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 498,
-        "fetch_age_seconds": 16,
+        "official_age_seconds": 850,
+        "fetch_age_seconds": 368,
         "official_ahead_of_fetch_seconds": -482,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -836935,8 +837675,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 658,
-        "fetch_age_seconds": 16,
+        "official_age_seconds": 1010,
+        "fetch_age_seconds": 368,
         "official_ahead_of_fetch_seconds": -642,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -836952,8 +837692,8 @@
       "source_url": "https://service.taipower.com.tw/ksds1/",
       "quality": {
         "status": "stale",
-        "official_age_seconds": 458,
-        "fetch_age_seconds": 16,
+        "official_age_seconds": 810,
+        "fetch_age_seconds": 368,
         "official_ahead_of_fetch_seconds": -442,
         "max_age_seconds": 300,
         "official_future_at_fetch": false
@@ -836962,16 +837702,101 @@
     {
       "network": "臺北市監測網",
       "station": "信義",
-      "value": "0.069",
+      "value": "0.081",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
+        "max_age_seconds": 900,
+        "official_future_at_fetch": false
+      }
+    },
+    {
+      "network": "臺北市監測網",
+      "station": "大直",
+      "value": "0.063",
+      "unit": "μSv/h",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
+      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "quality": {
+        "status": "fresh",
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
+        "max_age_seconds": 900,
+        "official_future_at_fetch": false
+      }
+    },
+    {
+      "network": "臺北市監測網",
+      "station": "南港",
+      "value": "0.067",
+      "unit": "μSv/h",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
+      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "quality": {
+        "status": "fresh",
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
+        "max_age_seconds": 900,
+        "official_future_at_fetch": false
+      }
+    },
+    {
+      "network": "臺北市監測網",
+      "station": "內湖",
+      "value": "0.078",
+      "unit": "μSv/h",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
+      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "quality": {
+        "status": "fresh",
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
+        "max_age_seconds": 900,
+        "official_future_at_fetch": false
+      }
+    },
+    {
+      "network": "臺北市監測網",
+      "station": "中正",
+      "value": "0.055",
+      "unit": "μSv/h",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
+      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "quality": {
+        "status": "fresh",
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
+        "max_age_seconds": 900,
+        "official_future_at_fetch": false
+      }
+    },
+    {
+      "network": "臺北市監測網",
+      "station": "中北",
+      "value": "0.066",
+      "unit": "μSv/h",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
+      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
+      "quality": {
+        "status": "fresh",
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -836981,82 +837806,14 @@
       "station": "木柵",
       "value": "0.064",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
-        "max_age_seconds": 900,
-        "official_future_at_fetch": false
-      }
-    },
-    {
-      "network": "臺北市監測網",
-      "station": "中北",
-      "value": "0.060",
-      "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
-      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
-      "quality": {
-        "status": "fresh",
-        "official_age_seconds": 322,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
-        "max_age_seconds": 900,
-        "official_future_at_fetch": false
-      }
-    },
-    {
-      "network": "臺北市監測網",
-      "station": "大直",
-      "value": "0.061",
-      "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
-      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
-      "quality": {
-        "status": "fresh",
-        "official_age_seconds": 322,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
-        "max_age_seconds": 900,
-        "official_future_at_fetch": false
-      }
-    },
-    {
-      "network": "臺北市監測網",
-      "station": "內湖",
-      "value": "0.081",
-      "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
-      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
-      "quality": {
-        "status": "fresh",
-        "official_age_seconds": 322,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
-        "max_age_seconds": 900,
-        "official_future_at_fetch": false
-      }
-    },
-    {
-      "network": "臺北市監測網",
-      "station": "中正",
-      "value": "0.063",
-      "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
-      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
-      "quality": {
-        "status": "fresh",
-        "official_age_seconds": 322,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837066,31 +837823,14 @@
       "station": "承德",
       "value": "0.057",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:52",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:57",
+      "fetched_at": "2026-12-17 09:01:13",
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 202,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -202,
-        "max_age_seconds": 900,
-        "official_future_at_fetch": false
-      }
-    },
-    {
-      "network": "臺北市監測網",
-      "station": "南港",
-      "value": "0.072",
-      "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
-      "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
-      "quality": {
-        "status": "fresh",
-        "official_age_seconds": 322,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_age_seconds": 254,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -253,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837098,16 +837838,16 @@
     {
       "network": "臺北市監測網",
       "station": "台北",
-      "value": "0.059",
+      "value": "0.060",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837115,16 +837855,16 @@
     {
       "network": "臺北市監測網",
       "station": "陽明山",
-      "value": "0.039",
+      "value": "0.038",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:13",
       "source_url": "https://www.tldep.gov.taipei/Public/EnvMonitoring/Radiation.aspx",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
-        "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_age_seconds": 374,
+        "fetch_age_seconds": 1,
+        "official_ahead_of_fetch_seconds": -373,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837132,16 +837872,16 @@
     {
       "network": "核安會全國監測網",
       "station": "磺潭",
-      "value": "0.050",
+      "value": "0.051",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837149,16 +837889,16 @@
     {
       "network": "核安會全國監測網",
       "station": "彭佳嶼",
-      "value": "0.053",
+      "value": "0.052",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837166,16 +837906,16 @@
     {
       "network": "核安會全國監測網",
       "station": "石門水庫",
-      "value": "0.032",
+      "value": "0.031",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837183,16 +837923,16 @@
     {
       "network": "核安會全國監測網",
       "station": "清華大學",
-      "value": "0.031",
+      "value": "0.030",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837200,16 +837940,16 @@
     {
       "network": "核安會全國監測網",
       "station": "石門",
-      "value": "0.041",
+      "value": "0.042",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837219,14 +837959,14 @@
       "station": "三芝",
       "value": "0.045",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837236,14 +837976,14 @@
       "station": "石崩山",
       "value": "0.035",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837253,14 +837993,14 @@
       "station": "茂林",
       "value": "0.037",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837270,14 +838010,14 @@
       "station": "金山",
       "value": "0.044",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837287,14 +838027,14 @@
       "station": "野柳",
       "value": "0.040",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837305,13 +838045,13 @@
       "value": "0.046",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837319,16 +838059,16 @@
     {
       "network": "核安會全國監測網",
       "station": "陽明山",
-      "value": "0.039",
+      "value": "0.038",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837338,14 +838078,14 @@
       "station": "大坪",
       "value": "0.052",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837356,13 +838096,13 @@
       "value": "0.055",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837370,16 +838110,16 @@
     {
       "network": "核安會全國監測網",
       "station": "台北",
-      "value": "0.059",
+      "value": "0.060",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837387,16 +838127,16 @@
     {
       "network": "核安會全國監測網",
       "station": "新店",
-      "value": "0.048",
+      "value": "0.047",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837407,13 +838147,13 @@
       "value": "0.055",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837421,16 +838161,16 @@
     {
       "network": "核安會全國監測網",
       "station": "龍潭",
-      "value": "0.059",
+      "value": "0.057",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837440,14 +838180,14 @@
       "station": "台中",
       "value": "0.053",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837455,16 +838195,16 @@
     {
       "network": "核安會全國監測網",
       "station": "玉里",
-      "value": "0.037",
+      "value": "0.036",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837474,14 +838214,14 @@
       "station": "台東",
       "value": "0.044",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837489,16 +838229,16 @@
     {
       "network": "核安會全國監測網",
       "station": "大武",
-      "value": "0.045",
+      "value": "0.044",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837509,13 +838249,13 @@
       "value": "0.032",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837526,13 +838266,13 @@
       "value": "0.047",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837543,13 +838283,13 @@
       "value": "0.054",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837557,16 +838297,16 @@
     {
       "network": "核安會全國監測網",
       "station": "牡丹水庫",
-      "value": "0.049",
+      "value": "0.050",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837574,16 +838314,16 @@
     {
       "network": "核安會全國監測網",
       "station": "恆春",
-      "value": "0.042",
+      "value": "0.043",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837591,16 +838331,16 @@
     {
       "network": "核安會全國監測網",
       "station": "龍泉",
-      "value": "0.045",
+      "value": "0.044",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837610,14 +838350,14 @@
       "station": "大光",
       "value": "0.052",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837627,14 +838367,14 @@
       "station": "墾丁",
       "value": "0.042",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837644,14 +838384,14 @@
       "station": "後壁湖",
       "value": "0.031",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837659,16 +838399,16 @@
     {
       "network": "核安會全國監測網",
       "station": "澳底",
-      "value": "0.053",
+      "value": "0.051",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837679,13 +838419,13 @@
       "value": "0.040",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837695,14 +838435,14 @@
       "station": "阿里山",
       "value": "0.099",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837713,13 +838453,13 @@
       "value": "0.068",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837727,16 +838467,16 @@
     {
       "network": "核安會全國監測網",
       "station": "榮湖淨水廠",
-      "value": "0.033",
+      "value": "0.034",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837744,16 +838484,16 @@
     {
       "network": "核安會全國監測網",
       "station": "椰油",
-      "value": "0.038",
+      "value": "0.039",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837763,14 +838503,14 @@
       "station": "新營",
       "value": "0.056",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837778,16 +838518,16 @@
     {
       "network": "核安會全國監測網",
       "station": "台南",
-      "value": "0.053",
+      "value": "0.055",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837797,14 +838537,14 @@
       "station": "南化水庫",
       "value": "0.048",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837815,13 +838555,13 @@
       "value": "0.067",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837829,16 +838569,16 @@
     {
       "network": "核安會全國監測網",
       "station": "新竹",
-      "value": "0.053",
+      "value": "0.054",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837849,13 +838589,13 @@
       "value": "0.032",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837863,16 +838603,16 @@
     {
       "network": "核安會全國監測網",
       "station": "澎湖",
-      "value": "0.031",
+      "value": "0.030",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837880,16 +838620,16 @@
     {
       "network": "核安會全國監測網",
       "station": "七美",
-      "value": "0.040",
+      "value": "0.039",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837899,14 +838639,14 @@
       "station": "東引",
       "value": "0.034",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837917,13 +838657,13 @@
       "value": "0.042",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837933,14 +838673,14 @@
       "station": "滿州",
       "value": "0.047",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837950,14 +838690,14 @@
       "station": "屏東市",
       "value": "0.049",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837965,16 +838705,16 @@
     {
       "network": "核安會全國監測網",
       "station": "小琉球",
-      "value": "0.058",
+      "value": "0.056",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -837982,16 +838722,16 @@
     {
       "network": "核安會全國監測網",
       "station": "基隆",
-      "value": "0.050",
+      "value": "0.046",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838002,13 +838742,13 @@
       "value": "0.043",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838019,13 +838759,13 @@
       "value": "0.046",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838035,14 +838775,14 @@
       "station": "苗栗",
       "value": "0.038",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:50",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838050,16 +838790,16 @@
     {
       "network": "核安會全國監測網",
       "station": "鯉魚潭水庫",
-      "value": "0.053",
+      "value": "0.052",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838069,14 +838809,14 @@
       "station": "合歡山",
       "value": "0.125",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838086,14 +838826,14 @@
       "station": "南投",
       "value": "0.050",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838101,16 +838841,16 @@
     {
       "network": "核安會全國監測網",
       "station": "彰化",
-      "value": "0.087",
+      "value": "0.089",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838121,13 +838861,13 @@
       "value": "0.053",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838135,16 +838875,16 @@
     {
       "network": "核安會全國監測網",
       "station": "麥寮",
-      "value": "0.053",
+      "value": "0.056",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838155,13 +838895,13 @@
       "value": "0.045",
       "unit": "μSv/h",
       "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 674,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -674,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838171,14 +838911,14 @@
       "station": "貯存場大門口",
       "value": "0.020",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:50",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 322,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -322,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
@@ -838186,22 +838926,22 @@
     {
       "network": "核安會全國監測網",
       "station": "蘭嶼氣象站",
-      "value": "0.017",
+      "value": "0.016",
       "unit": "μSv/h",
-      "official_time": "2026-12-17 08:45",
-      "fetched_at": "2026-12-17 08:55:22",
+      "official_time": "2026-12-17 08:55",
+      "fetched_at": "2026-12-17 09:01:14",
       "source_url": "https://www.nusc.gov.tw/open/gammamonitor_u.csv",
       "quality": {
         "status": "fresh",
-        "official_age_seconds": 622,
+        "official_age_seconds": 374,
         "fetch_age_seconds": 0,
-        "official_ahead_of_fetch_seconds": -622,
+        "official_ahead_of_fetch_seconds": -374,
         "max_age_seconds": 900,
         "official_future_at_fetch": false
       }
     }
   ],
-  "generated_at": "2026-12-17 08:55:22 +08:00",
+  "generated_at": "2026-12-17 09:01:14 +08:00",
   "caskMonitoring": {
     "npp1": {
       "schema_version": 1,
@@ -839066,6 +839806,6 @@
       "estimated_active_full_load_assemblies": 174
     }
   },
-  "batch_time": "2026-12-17 08:55:00",
+  "batch_time": "2026-12-17 09:00:00",
   "batch_interval_seconds": 300
 }
